@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/* The accent hue slowly cycles through the full color wheel over a very long
+   loop. Custom properties only animate when registered with @property, so we
+   register --accent-hue, then derive both accent colors from it below. */
+@property --accent-hue {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 252;
+}
+
+:root {
+  color-scheme: dark;
+
+  /* One full 360° rotation. Bump this duration to make the drift even slower. */
+  --accent-hue: 252;
+  animation: accent-hue-cycle 900s linear infinite;
+}
+
+@keyframes accent-hue-cycle {
+  to {
+    --accent-hue: 612; /* 252 + 360 */
+  }
+}
+
+/* Respect users who prefer reduced motion: hold a static accent. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    animation: none;
+  }
+}
+
+@theme {
+  --color-bg: #0a0a0f;
+  --color-surface: #12121a;
+  --color-surface-2: #1a1a26;
+  --color-border: #262636;
+  --color-text: #e7e7ee;
+  --color-muted: #9a9ab0;
+  /* Both accents are driven by the animated --accent-hue. accent-2 trails the
+     main accent by a fixed offset so their relationship stays consistent. */
+  --color-accent: hsl(var(--accent-hue) 100% 68%);
+  --color-accent-2: hsl(calc(var(--accent-hue) - 63) 84% 53%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-outfit), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.glow {
+  background: radial-gradient(
+      600px circle at 20% 10%,
+      hsl(var(--accent-hue) 100% 68% / 0.18),
+      transparent 40%
+    ),
+    radial-gradient(
+      500px circle at 85% 20%,
+      hsl(calc(var(--accent-hue) - 63) 84% 53% / 0.12),
+      transparent 40%
+    );
+}
