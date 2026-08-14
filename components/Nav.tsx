@@ -16,7 +16,7 @@ export function Nav() {
     <header className="sticky top-0 z-50 border-b border-border bg-bg/70 backdrop-blur-md">
       <nav className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
         <Link href="/" className="font-semibold tracking-tight">
-          Andreu<span className="text-accent">.</span>
+          Andreu Hernanz
         </Link>
         <ul className="flex items-center gap-1">
           {links.map((link) => {

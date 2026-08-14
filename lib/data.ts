@@ -105,23 +105,42 @@ export const education = [
   },
 ];
 
-export const projects = [
+/* The landing page filters projects by discipline with a radio group. Each
+   project declares which one it belongs to; the labels live in `disciplines`
+   so the filter UI stays driven by data. */
+export type Discipline = "fullstack" | "game";
+
+export const disciplines: { id: Discipline; label: string }[] = [
+  { id: "fullstack", label: "Fullstack dev" },
+  { id: "game", label: "Game dev" },
+];
+
+export const projects: {
+  name: string;
+  description: string;
+  tags: string[];
+  url: string;
+  discipline: Discipline;
+}[] = [
   {
     name: "Mr Shake Shop",
     description: "E-commerce web project built and maintained during work at BCS.",
     tags: ["React", "Web"],
     url: "http://www.mrshake.shop/",
+    discipline: "fullstack",
   },
   {
     name: "Goovide",
     description: "Final Degree Project — an interactive game experience.",
     tags: ["Unreal Engine", "Game"],
     url: "https://grand-puppeteer.itch.io/goovide",
+    discipline: "game",
   },
   {
     name: "Into The Groove",
     description: "A rhythm-driven interactive game experience.",
     tags: ["Unity", "Game"],
     url: "https://asynchron.itch.io/into-the-groove",
+    discipline: "game",
   },
 ];
