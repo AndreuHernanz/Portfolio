@@ -7,6 +7,8 @@ import {
   education,
   projects,
 } from "@/lib/data";
+import Link from "next/link";
+import { countMedia } from "@/lib/media";
 
 export const metadata: Metadata = {
   title: `CV — ${profile.name}`,
@@ -86,12 +88,14 @@ export default function CVPage() {
           <section>
             <SectionTitle>Selected Projects</SectionTitle>
             <div className="grid gap-4 sm:grid-cols-2">
-              {projects.map((project) => (
-                <a
-                  key={project.name}
-                  href={project.url}
-                  target="_blank"
-                  rel="noreferrer"
+              {projects.map((project) => {
+                const hasPage = countMedia(project.slug) > 0 || Boolean(project.problem);
+                const Tag = hasPage ? Link : "a";
+                return (
+                <Tag
+                  key={project.slug}
+                  href={hasPage ? `/projects/${project.slug}` : (project.live ?? "#")}
+                  {...(hasPage ? {} : { target: "_blank", rel: "noreferrer" })}
                   className="group border border-border bg-surface p-5 transition-colors hover:border-accent"
                 >
                   <div className="flex items-center justify-between">
@@ -99,14 +103,14 @@ export default function CVPage() {
                       {project.name}
                     </h3>
                     <span className="text-muted transition-transform group-hover:translate-x-0.5">
-                      ↗
+                      {hasPage ? "→" : "↗"}
                     </span>
                   </div>
                   <p className="mt-2 text-sm text-muted">
-                    {project.description}
+                    {project.tagline}
                   </p>
                   <div className="mt-3 flex flex-wrap gap-2">
-                    {project.tags.map((tag) => (
+                    {project.stack.slice(0, 4).map((tag) => (
                       <span
                         key={tag}
                         className="bg-surface-2 px-2.5 py-0.5 text-xs text-muted"
@@ -115,8 +119,9 @@ export default function CVPage() {
                       </span>
                     ))}
                   </div>
-                </a>
-              ))}
+                </Tag>
+                );
+              })}
             </div>
           </section>
 

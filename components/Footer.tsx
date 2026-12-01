@@ -6,7 +6,7 @@ export function Footer() {
       id="contact"
       className="border-t border-border bg-surface"
     >
-      <div className="mx-auto max-w-5xl px-6 py-12">
+      <div className="mx-auto max-w-6xl px-6 py-12">
         <div className="grid gap-10 sm:grid-cols-2">
           <div>
             <h2 className="text-lg font-semibold">Let&apos;s get in touch</h2>

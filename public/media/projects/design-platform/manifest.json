@@ -1,0 +1,320 @@
+[
+  {
+    "file": "images/01-login.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Login screen over an interactive, animated Pts.js canvas"
+  },
+  {
+    "file": "images/02-kanban-board.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Kanban board with ticket-style cards: number, priority, client, assignee and due date"
+  },
+  {
+    "file": "images/02b-kanban-review-columns.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Right side of the board: internal review, account validation, changes and closed"
+  },
+  {
+    "file": "images/03-kanban-full-workflow.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1080,
+    "caption": "All 8 workflow columns at a glance, from Backlog to Closed"
+  },
+  {
+    "file": "images/04-kanban-filter-rich-media.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Board filtered to Rich Media requests, which pass through the coder's Development stage"
+  },
+  {
+    "file": "images/05-ticket-detail.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Ticket detail: order data, production, rate-card pieces by funnel stage, team comments"
+  },
+  {
+    "file": "images/06-ticket-brief.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Ticket brief in rich text, content for production and workflow action buttons"
+  },
+  {
+    "file": "images/07-ticket-outsourced.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Outsourced ticket: freelancer delivery with client annotations and approve / reject"
+  },
+  {
+    "file": "images/08-ticket-delivery.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Account brief vs. freelancer brief, required skills and the delivery gallery"
+  },
+  {
+    "file": "images/09-ticket-change-rounds.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Ticket in Changes requested: round counter and versioned deliveries"
+  },
+  {
+    "file": "images/10-assign-dialog.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Art director assigns a ticket: designer, hours and delivery date checked against load"
+  },
+  {
+    "file": "images/11-outsource-dialog.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Outsourcing: pool or direct invite, price mode, deadline and freelancer availability"
+  },
+  {
+    "file": "images/12-new-request-type.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "New request: choose between a creatives request and a Rich Media request"
+  },
+  {
+    "file": "images/13-new-request-pieces.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Request form: rate-card pieces grouped by funnel stage, hours computed automatically"
+  },
+  {
+    "file": "images/14-new-request-brief.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Request form: rich-text brief, editable links and content upload"
+  },
+  {
+    "file": "images/15-new-request-rich-media.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Rich Media request: format, server path, Figma file and landing URLs with UTMs"
+  },
+  {
+    "file": "images/16-closed-tickets.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Closed tickets archive grouped by month of closure"
+  },
+  {
+    "file": "images/17-freelancer-pool.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Freelancer view of the job pool: direct invitations and open jobs to bid on"
+  },
+  {
+    "file": "images/18-pool-proposal.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Freelancer sending a price proposal and message for a negotiable pool job"
+  },
+  {
+    "file": "images/19-freelancer-my-work.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Freelancer dashboard: own availability, invitations and work in progress"
+  },
+  {
+    "file": "images/20-freelancer-ticket.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Freelancer ticket view: brief, delivery upload and chat with the coordinator"
+  },
+  {
+    "file": "images/21-internal-reviews.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Reviews inbox: approve or reject a delivery at each level of the review chain"
+  },
+  {
+    "file": "images/22-guest-review-portal.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Guest review portal opened via magic link, with the client's annotations"
+  },
+  {
+    "file": "images/23-guest-annotator.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Freehand annotation tool: reviewers draw directly on the delivered creative"
+  },
+  {
+    "file": "images/24-availability-planner.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Availability planner: each person's work queue on the calendar vs. delivery dates"
+  },
+  {
+    "file": "images/25-availability-expanded.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Planner over 4 weeks: tickets as draggable blocks, meetings, absences and holidays"
+  },
+  {
+    "file": "images/26-team-load.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Team load traffic light and automatic 'needs outsourcing' suggestions"
+  },
+  {
+    "file": "images/27-metrics-kpis.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Metrics: 90-day KPIs computed from tickets and their history"
+  },
+  {
+    "file": "images/28-metrics-breakdown.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Metrics breakdown: on-time rate, change rounds by reason, hours by client"
+  },
+  {
+    "file": "images/29-rate-card.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Rate card: services with hours per unit and collaborator price, Excel import/export"
+  },
+  {
+    "file": "images/30-users-roles.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "User management: roles and design sub-functions (art direction, coordination, designer)"
+  },
+  {
+    "file": "images/31-freelancers-ratings.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Freelancer evaluations: skills, star rating and internal notes"
+  },
+  {
+    "file": "images/32-audit-log.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Audit log: every workflow step stored with before/after values"
+  },
+  {
+    "file": "images/33-email-templates.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Email template previews: when each notification is sent and to whom"
+  },
+  {
+    "file": "images/34-settings.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Settings: profile, reviewer reminders, skills catalogue and ticket colour palette"
+  },
+  {
+    "file": "images/35-notifications.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "In-app notifications, each linked to its ticket"
+  },
+  {
+    "file": "images/36-account-view.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Account manager view filtered to their own requests across the workflow"
+  },
+  {
+    "file": "images/37-kanban-drag.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Dragging a card: each column shows whether the move is allowed and which action it runs"
+  },
+  {
+    "file": "images/38-load-impact-toast.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "After a move, a toast shows how the assignee's workload changed"
+  },
+  {
+    "file": "images/m01-login.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Login on mobile"
+  },
+  {
+    "file": "images/m02-guest-review.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Guest review portal on mobile, with annotated deliveries"
+  },
+  {
+    "file": "images/m03-guest-decision.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Guest reviewer approving or rejecting a delivery from a phone"
+  },
+  {
+    "file": "video/kanban-drag.mp4",
+    "kind": "video",
+    "w": 1440,
+    "h": 900,
+    "poster": "video/kanban-drag-poster.webp",
+    "caption": "Dragging a ticket from Queued to In progress, followed by the load-impact toast"
+  },
+  {
+    "file": "video/ticket-modal.mp4",
+    "kind": "video",
+    "w": 1440,
+    "h": 900,
+    "poster": "video/ticket-modal-poster.webp",
+    "caption": "Opening an outsourced ticket: details, review chain and the annotated delivery"
+  },
+  {
+    "file": "video/guest-annotate.mp4",
+    "kind": "video",
+    "w": 1440,
+    "h": 900,
+    "poster": "video/guest-annotate-poster.webp",
+    "caption": "Guest reviewer drawing annotations on a delivered creative"
+  }
+]

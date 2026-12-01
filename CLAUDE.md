@@ -27,8 +27,10 @@ changing any UI, and follow them unless I explicitly ask otherwise.
 - In practice: avoid `rounded-*` classes. If a genuinely circular element is needed, that's fine.
 
 ### Typography
-- **Font: Outfit** (Google Fonts), loaded via `next/font/google` in `app/layout.tsx`
-  and exposed as the `--font-outfit` CSS variable, wired into `body` in `app/globals.css`.
+- **Font: Geist** (a neutral, Helvetica-like grotesque — professional and elegant; do not
+  use Outfit), loaded via `next/font/google` in `app/layout.tsx` and exposed as the
+  `--font-geist` CSS variable, wired into `body` in `app/globals.css` with a Helvetica
+  fallback stack. Geist Mono is available as `font-mono` for numbers/labels if needed.
 - Do not add raw `<link>` tags for fonts — use `next/font` so fonts are self-hosted.
 
 ## Conventions
@@ -37,5 +39,5 @@ changing any UI, and follow them unless I explicitly ask otherwise.
 - Keep the landing page minimal — the project showcase will fill it later.
 
 ## Commands
-- `npm run dev` — dev server
+- `npm run dev` — dev server (port 4444: http://localhost:4444)
 - `npm run build` — production build (run to verify changes compile)

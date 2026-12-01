@@ -1,0 +1,289 @@
+[
+  {
+    "file": "images/01-login.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Login screen of the rebranded Intelligence Platform, dark design with animated curves"
+  },
+  {
+    "file": "images/02-client-portal-home.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Client portal home: cumulative delivery per line since the start, with forecast and KPIs"
+  },
+  {
+    "file": "images/03-client-portal-campaign.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Client portal campaign page: goal progress vs expected pace, deviation and platform KPIs"
+  },
+  {
+    "file": "images/04-client-portal-campaign-charts.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Client campaign charts: cumulative impressions and investment vs plan, with forecast"
+  },
+  {
+    "file": "images/05-client-portal-line-breakdown.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Line detail for clients: placements breakdown, sticky KPI bar and day-by-day table"
+  },
+  {
+    "file": "images/06-view-as-client-portal.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "\"View as user\": an admin browsing the client portal read-only inside a red frame"
+  },
+  {
+    "file": "images/07-briefings-list.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Briefings (media plans) list with type, status, flight dates, budget and version badges"
+  },
+  {
+    "file": "images/08-briefing-detail-versions.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Briefing detail with version tabs (v1-v3), budget vs real spend, fee and flight dates"
+  },
+  {
+    "file": "images/09-briefing-detail-lines.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Briefing lines: platforms, link status, actual vs planned investment and margin"
+  },
+  {
+    "file": "images/10-wip-pacing-table.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "WIP pacing board: every running line colour-coded by pacing, with filters and saved views"
+  },
+  {
+    "file": "images/11-wip-line-charts.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "WIP line charts: actual vs ideal, goal line, forecast, optimisation markers and KPI bars"
+  },
+  {
+    "file": "images/12-wip-cpm-optimizations.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Daily CPM bars vs the brief price, plus the optimisation history logged for the line"
+  },
+  {
+    "file": "images/13-campaigns-list.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Platform campaigns synced from DV360, Google Ads, Meta, TikTok and other platforms"
+  },
+  {
+    "file": "images/14-control-board-summary.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Yearly control board: managed investment, billing, gross profit, margin and format mix"
+  },
+  {
+    "file": "images/15-control-board-clients.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Control board by client: real billing vs business plan and media-buying share"
+  },
+  {
+    "file": "images/16-control-board-margins.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Margins tab: real margin per piece vs target, and the minimum price needed to hit it"
+  },
+  {
+    "file": "images/17-proposals-list.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Commercial proposals list with generated proposal codes, budgets, owners and CRM status"
+  },
+  {
+    "file": "images/18-proposals-board.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Proposals kanban board: backlog, in progress, delivered, accepted and rejected"
+  },
+  {
+    "file": "images/19-proposal-detail.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Proposal detail with web-proposal publishing, proposal data and projects per House"
+  },
+  {
+    "file": "images/20-commercial-dashboard.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Commercial dashboard: pipeline, open and won business, cycle times and decisions due"
+  },
+  {
+    "file": "images/21-cost-analysis.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Cost analysis: real buy vs sell unit costs grouped by platform, type and objective"
+  },
+  {
+    "file": "images/22-purchase-orders-history.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Purchase orders history with issuer, mode, author and audit columns"
+  },
+  {
+    "file": "images/23-invoices-history.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Invoice history with Holded sync status, linked purchase order and creator"
+  },
+  {
+    "file": "images/24-invoice-detail.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Invoice detail: issuer and client blocks, concepts and total"
+  },
+  {
+    "file": "images/25-companies-list.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Companies (clients) list with fiscal data and platform integrations"
+  },
+  {
+    "file": "images/26-company-sheet.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Redesigned company sheet: basic info, fees, payment terms, client context and contact"
+  },
+  {
+    "file": "images/27-users-list.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Admin section with tabs: users list with roles, status and last connection"
+  },
+  {
+    "file": "images/28-user-sheet.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Redesigned user sheet: role, owned companies, company access and login history"
+  },
+  {
+    "file": "images/29-view-as-frame.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "\"View as user\" red frame: the app exactly as an Account Manager sees it, read-only"
+  },
+  {
+    "file": "images/30-time-log-admin.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Task log for admins: hours of external collaborators by person, client and task"
+  },
+  {
+    "file": "images/31-external-my-clients.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "External collaborator home: assigned clients, briefing states and next action"
+  },
+  {
+    "file": "images/32-time-log-start-dialog.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Starting the stopwatch: pick client, briefing, task type and notes"
+  },
+  {
+    "file": "images/33-time-log-stopwatch.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Time tracking with a live stopwatch card and the day-by-day task log"
+  },
+  {
+    "file": "images/34-data-model.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Data model page: campaign aggregation flow diagram (Mermaid) in the admin Info tab"
+  },
+  {
+    "file": "images/35-mcp-authorize.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "OAuth consent screen for connecting Claude to the Intelligence MCP server"
+  },
+  {
+    "file": "images/36-dark-wip-charts.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Dark mode: WIP line charts with goal, forecast and optimisation markers"
+  },
+  {
+    "file": "images/37-dark-briefing-detail.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Dark mode: briefing detail with its lines table"
+  },
+  {
+    "file": "images/38-dark-client-portal-campaign.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Dark mode: client portal campaign page with goal progress"
+  },
+  {
+    "file": "images/39-dark-proposals-board.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Dark mode: commercial proposals kanban board"
+  },
+  {
+    "file": "images/40-architecture-diagram.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 237,
+    "caption": "Architecture: Cloud Scheduler, metrics dispatcher, Pub/Sub, processor and Postgres"
+  },
+  {
+    "file": "images/41-og-brand.webp",
+    "kind": "desktop",
+    "w": 1200,
+    "h": 630,
+    "caption": "House Intelligence Platform brand image (Open Graph card)"
+  }
+]

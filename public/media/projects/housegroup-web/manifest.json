@@ -1,0 +1,340 @@
+[
+  {
+    "file": "images/01-home-hero.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Home hero: oversized 'House Group.' wordmark and 'Human Strategy, AI Efficiency.'"
+  },
+  {
+    "file": "images/02-about-ecosystem.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "About section introducing House Group as an ecosystem of agencies"
+  },
+  {
+    "file": "video/houses-scroll-assemble.mp4",
+    "kind": "video",
+    "w": 1440,
+    "h": 900,
+    "caption": "Pinned scroll animation: the logo rises in a black circle that grows to fill the screen",
+    "poster": "video/houses-scroll-assemble-poster.webp"
+  },
+  {
+    "file": "images/03-houses-scroll-01.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "HousesScroll animation, step 1: the four-House logo rises inside a black circle"
+  },
+  {
+    "file": "images/03-houses-scroll-02.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "HousesScroll step 2: the logo pinned at the centre of the viewport"
+  },
+  {
+    "file": "images/03-houses-scroll-03.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "HousesScroll step 3: the circle expands and the four House icons split apart"
+  },
+  {
+    "file": "images/03-houses-scroll-04.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "HousesScroll step 4: full-screen black stage, 'Four houses, one single logic'"
+  },
+  {
+    "file": "images/03-houses-scroll-05.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "HousesScroll step 5: icons dim as the scroll moves into the individual Houses"
+  },
+  {
+    "file": "video/houses-scroll-four-houses.mp4",
+    "kind": "video",
+    "w": 1440,
+    "h": 900,
+    "caption": "Scrolling through the four Houses: each icon lights up with its own accent colour",
+    "poster": "video/houses-scroll-four-houses-poster.webp"
+  },
+  {
+    "file": "images/03-houses-scroll-06.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "HousesScroll: House of Media panel in coral, with progress pill navigation"
+  },
+  {
+    "file": "images/03-houses-scroll-07.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "HousesScroll: House of Digital panel in blue"
+  },
+  {
+    "file": "images/03-houses-scroll-08.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "HousesScroll: House of AI panel in mint"
+  },
+  {
+    "file": "images/04-methodology.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Methodology: five-step integrated process from business insight to data-driven decisions"
+  },
+  {
+    "file": "images/05-technology-1.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Technology section intro: technology as part of the methodology"
+  },
+  {
+    "file": "images/05-technology-2.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House Intelligence platform demo with live KPI tiles and an interactive Recharts area chart"
+  },
+  {
+    "file": "images/05-technology-3.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House Impact technology: dynamic creative cards (Dynamic, Engage, Feel)"
+  },
+  {
+    "file": "images/05-technology-4.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House AI Content Platform and UGC Platform UI mock-ups"
+  },
+  {
+    "file": "images/05-technology-5.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Custom AI solutions: animated agent-flow log for media planning and pharma tools"
+  },
+  {
+    "file": "images/06-group-in-figures.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "The group in figures: 4 Houses, 30+ countries, 5 continents, €21M+ managed"
+  },
+  {
+    "file": "images/07-clients.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Client logo marquee: 'Who trusts us'"
+  },
+  {
+    "file": "images/08-partners.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Media and platform partners marquee (Netflix, Spotify, Prime Video and more)"
+  },
+  {
+    "file": "images/09-testimonials.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Client testimonials carousel"
+  },
+  {
+    "file": "images/10-impact-bcorp.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Impact section on a dark band: growth with positive impact (B Corp)"
+  },
+  {
+    "file": "images/11-markets.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Markets: four markets with local teams (Spain, Italy, Miami, Mexico)"
+  },
+  {
+    "file": "images/12-talk-ask-ai.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Contact CTA plus 'Ask your favourite AI about House Group' prompt buttons"
+  },
+  {
+    "file": "images/13-impact-hero.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Impact 2026 page hero with full-bleed forest photography"
+  },
+  {
+    "file": "images/14-impact-bcorp-certified.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Impact page: B Corp certification card and what being a B Corp means"
+  },
+  {
+    "file": "images/15-impact-culture-figures.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Impact page: equality and diversity culture with key figures"
+  },
+  {
+    "file": "images/16-insights-index.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House Insights blog index with featured article"
+  },
+  {
+    "file": "images/17-insights-grid.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Insights article grid with per-House filter chips"
+  },
+  {
+    "file": "images/18-insight-article.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Insight article page: 'ChatGPT Ads arrives in Spain'"
+  },
+  {
+    "file": "images/19-insight-article-body.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Article body with sticky table of contents"
+  },
+  {
+    "file": "images/20-press-room.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Press room: media coverage cards"
+  },
+  {
+    "file": "images/21-press-cards.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Press room grid of magazine and newspaper features with PDF viewer badges"
+  },
+  {
+    "file": "images/22-faq.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "FAQ page hero"
+  },
+  {
+    "file": "images/23-faq-accordion.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "FAQ accordion grouped by topic with category tabs"
+  },
+  {
+    "file": "images/24-talk-form.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Talk page: contact form with Cloudflare Turnstile and next-steps list"
+  },
+  {
+    "file": "images/25-footer.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Site footer with House links, B Corp and Climate Action badges"
+  },
+  {
+    "file": "images/26-ownat-dashboard.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Ownat demo: brand-monitoring dashboard with KPI tiles (mock data)"
+  },
+  {
+    "file": "images/27-ownat-reputation.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Ownat demo: social channel metrics and Google reviews charts"
+  },
+  {
+    "file": "images/28-ownat-seo.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Ownat demo: domain authority, SEO keyword rankings and backlinks"
+  },
+  {
+    "file": "images/29-ownat-press-hashtags.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Ownat demo: press mentions and hashtag campaign activity"
+  },
+  {
+    "file": "images/m01-home-hero.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile home hero"
+  },
+  {
+    "file": "images/m02-houses-logo.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile HousesScroll: logo inside the black circle"
+  },
+  {
+    "file": "images/m03-four-houses.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile HousesScroll: 'Four houses, one single logic'"
+  },
+  {
+    "file": "images/m04-house-of-media.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile HousesScroll: House of Media panel"
+  },
+  {
+    "file": "images/m05-group-in-figures.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile: the group in figures"
+  },
+  {
+    "file": "images/m06-impact.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile: impact section on dark background"
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "file": "images/01-landing-hero.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Creator-facing landing: hero with a live, simulated creator dashboard"
+  },
+  {
+    "file": "images/02-landing-2.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "How it works and why creators join — clear three-step onboarding"
+  },
+  {
+    "file": "images/03-landing-3.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "FAQ and call to action, built for SEO with FAQPage structured data"
+  },
+  {
+    "file": "images/04-landing-4.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Contact form wired to the admin inbox and footer with legal pages"
+  },
+  {
+    "file": "images/08-resources.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Resource centre: MDX guides for creators, included in the sitemap"
+  },
+  {
+    "file": "images/09-login.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Login with email/password or Google, backed by Firebase Auth"
+  },
+  {
+    "file": "images/10-register.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Role-aware registration for creators and companies"
+  },
+  {
+    "file": "images/20-creator-profile.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Creator profile: verified badge, languages, content tags and socials"
+  },
+  {
+    "file": "images/21-creator-profile-portfolio.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Video portfolio — uploads go straight to R2 with presigned URLs"
+  },
+  {
+    "file": "images/22-creator-edit-profile.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Profile editor: personal, legal/tax, shipping and social data"
+  },
+  {
+    "file": "images/23-creator-campaigns.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Campaign discovery: open briefs from brands, filtered to the creator"
+  },
+  {
+    "file": "images/24-creator-campaign-detail.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Campaign brief with technical requirements and the apply flow"
+  },
+  {
+    "file": "images/25-creator-applications.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Applications tracker with live status per campaign"
+  },
+  {
+    "file": "images/26-creator-orders.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Collaborations in progress, each with its own progress bar"
+  },
+  {
+    "file": "images/27-creator-order-detail.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Order timeline: shipment, product received, creation, review, payment"
+  },
+  {
+    "file": "images/28-creator-chats.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Unified inbox: brand chats, order chats and support in one place"
+  },
+  {
+    "file": "images/29-creator-chat-brand.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Brand ↔ creator conversation, invitations appear in the timeline"
+  },
+  {
+    "file": "images/30-creator-chat-order.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Order chat between creator and brand"
+  },
+  {
+    "file": "images/31-creator-support.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Support chat with the House of Stories team"
+  },
+  {
+    "file": "images/40-company-dashboard.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Company dashboard: brands and campaigns at a glance"
+  },
+  {
+    "file": "images/41-company-creators.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Creator search ranked by an Elo-style quality score"
+  },
+  {
+    "file": "images/41b-company-creators-map.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Map view of creators (Leaflet + CARTO) with distance filtering"
+  },
+  {
+    "file": "images/41c-company-creators-filters.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Advanced filters: demographics, languages, tags and radius"
+  },
+  {
+    "file": "images/42-company-creator-profile.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Creator profile as seen by a brand, with invite and message actions"
+  },
+  {
+    "file": "images/43-company-campaign-candidates.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Candidate review: accept or reject applicants in one click"
+  },
+  {
+    "file": "images/44-company-campaign-active.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Active campaign with hired creators and their order status"
+  },
+  {
+    "file": "images/45-company-new-campaign.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Campaign builder: brief, budget or barter, formats and targeting"
+  },
+  {
+    "file": "images/46-company-brand.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Brand management for agencies running several brands"
+  },
+  {
+    "file": "images/47-company-orders.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Every collaboration grouped by campaign with its current state"
+  },
+  {
+    "file": "images/48-company-order-review.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Order review: shipping, deliverable versions and chat side by side"
+  },
+  {
+    "file": "images/49-company-chats.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Company inbox across brands, orders and support"
+  },
+  {
+    "file": "images/60-admin-dashboard.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Admin overview: platform stats, new users and new videos to moderate"
+  },
+  {
+    "file": "images/61-admin-users.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Companies and creators with Elo, activity and approval status"
+  },
+  {
+    "file": "images/62-admin-users-review.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Creator review queue with portfolio previews and quality badge"
+  },
+  {
+    "file": "images/63-admin-user-detail.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "User editor: status, badge, Elo boost and account data"
+  },
+  {
+    "file": "images/64-admin-campaigns.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "All campaigns across brands with activity counters"
+  },
+  {
+    "file": "images/65-admin-applications.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Applications management across the whole platform"
+  },
+  {
+    "file": "images/66-admin-orders.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Orders with logistics, price and full status timeline"
+  },
+  {
+    "file": "images/67-admin-portfolios.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Portfolio moderation by scan status"
+  },
+  {
+    "file": "images/68-admin-transcode.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Video recompression queue with live ffmpeg progress from the worker"
+  },
+  {
+    "file": "images/69-admin-support.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Support inbox for every user"
+  },
+  {
+    "file": "images/70-admin-email-templates.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "1:1 previews of every transactional email"
+  },
+  {
+    "file": "images/71-admin-mails-sent.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Email log with delivery, open, click and bounce events from Resend"
+  },
+  {
+    "file": "images/72-admin-mail-detail.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Single email with its rendered HTML and event history"
+  },
+  {
+    "file": "images/73-admin-logs.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Audit log of every admin change with before/after values"
+  },
+  {
+    "file": "images/75-admin-invitations.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Invitations sent by brands to creators"
+  },
+  {
+    "file": "images/m01-landing.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile landing"
+  },
+  {
+    "file": "images/m02-creator-profile.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile creator profile with bottom navigation"
+  },
+  {
+    "file": "images/m03-creator-campaigns.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile campaign discovery"
+  },
+  {
+    "file": "images/m04-creator-order.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile order timeline"
+  },
+  {
+    "file": "images/m05-company-creators.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile creator search for brands"
+  },
+  {
+    "file": "images/m06-creator-chat.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile brand chat"
+  },
+  {
+    "file": "video/landing-hero.mp4",
+    "poster": "video/landing-hero-poster.webp",
+    "kind": "video",
+    "w": 1440,
+    "h": 900,
+    "caption": "Landing hero: the simulated creator dashboard animates through its states"
+  },
+  {
+    "file": "video/creator-search.mp4",
+    "poster": "video/creator-search-poster.webp",
+    "kind": "video",
+    "w": 1440,
+    "h": 900,
+    "caption": "Brand view: browsing ranked creators, then switching to the map"
+  }
+]

@@ -1,0 +1,409 @@
+[
+  {
+    "file": "images/00-four-houses.webp",
+    "kind": "desktop",
+    "w": 2400,
+    "h": 1560,
+    "caption": "The four House agency sites: one shared Next.js template, four accent colours"
+  },
+  {
+    "file": "video/hom-horizontal-hero.mp4",
+    "kind": "video",
+    "w": 1440,
+    "h": 900,
+    "caption": "GSAP ScrollTrigger pinned hero: vertical scroll drives a horizontal slide",
+    "poster": "video/hom-horizontal-hero-poster.webp"
+  },
+  {
+    "file": "images/hom-01-hero.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of Media hero with coral accent and an infinite channel ticker"
+  },
+  {
+    "file": "images/hom-02-hero-horizontal-scroll.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of Media: pinned hero mid-way through its horizontal scroll transition"
+  },
+  {
+    "file": "images/hom-03-hero-manifesto.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of Media: second hero panel with the agency manifesto"
+  },
+  {
+    "file": "images/hom-04-channels.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of Media channels section with product-shot cards (TV, Audio, Paid Media)"
+  },
+  {
+    "file": "images/hom-05-channels-carousel.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Channels Swiper carousel: Editorial, Retail and Out-of-Home media"
+  },
+  {
+    "file": "images/hom-06-technology.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Proprietary technology section with large editorial imagery"
+  },
+  {
+    "file": "images/hom-07-services.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Services accordion: data analytics, media planning, creativity and AI, buying"
+  },
+  {
+    "file": "images/hom-08-projects-clients.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Project cards (Live Nation, Mango Man, KH7 USA) above the client logo strip"
+  },
+  {
+    "file": "images/hom-09-reviews-footer.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Client review cards and the coral footer"
+  },
+  {
+    "file": "images/hom-10-projects-page.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Projects page: case study cards and client logos"
+  },
+  {
+    "file": "images/hom-11-case-live-nation-hero.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Case study hero: Live Nation, Rosalía concerts in Spain"
+  },
+  {
+    "file": "images/hom-12-case-challenge-strategy.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Case study: the challenge and the strategy cards"
+  },
+  {
+    "file": "images/hom-13-case-results.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Case study results: +58% CTR, +89% viewability, -17% CPC"
+  },
+  {
+    "file": "images/hom-14-technology-page.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Technology page intro with format chips (Rich Media, DCO, Display, Video, Native)"
+  },
+  {
+    "file": "images/hom-15-tech-premium-impact.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House Premium Impact: rich media, DCO and display format showcase"
+  },
+  {
+    "file": "images/hom-16-tech-format-comparison.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Format comparison table with check / cross matrix"
+  },
+  {
+    "file": "images/hom-17-tech-demand-impact.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House Demand Impact: demand-generation model with benefit card"
+  },
+  {
+    "file": "images/hom-18-channels-page.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Channels page intro with channel filter chips"
+  },
+  {
+    "file": "images/hom-19-channels-tv.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Channels page: Streaming TV, Digital TV and Linear TV cards"
+  },
+  {
+    "file": "images/hom-20-channels-editorial.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Channels page: editorial media (blogs, press, magazines)"
+  },
+  {
+    "file": "images/hom-21-channels-ooh.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Channels page: out-of-home, digital OOH and fake-OOH formats"
+  },
+  {
+    "file": "images/hom-m01-hero.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "House of Media mobile hero"
+  },
+  {
+    "file": "images/hom-m02-technology.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "House of Media mobile: proprietary technology section"
+  },
+  {
+    "file": "images/hod-01-hero.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of Digital hero in blue with a curved floating keyword cloud"
+  },
+  {
+    "file": "images/hod-02-hero-horizontal-scroll.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of Digital: pinned hero sliding horizontally"
+  },
+  {
+    "file": "images/hod-03-hero-manifesto.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of Digital: manifesto panel, 'driving growth through digital'"
+  },
+  {
+    "file": "images/hod-04-growth-engines.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Growth engines section: Growth Strategy, Commerce, BrandFormance"
+  },
+  {
+    "file": "images/hod-05-growth-engines-carousel.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Growth engines carousel: Intelligence, Creative Lab, Organic"
+  },
+  {
+    "file": "images/hod-06-intelligence-platform.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House Intelligence Platform section with full-width visual"
+  },
+  {
+    "file": "images/hod-07-growth-in-action.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Growth in Action accordion"
+  },
+  {
+    "file": "images/hod-08-platforms-projects.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Platform partner logos and the projects carousel"
+  },
+  {
+    "file": "images/hod-09-reviews-footer.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Client reviews and the blue House of Digital footer"
+  },
+  {
+    "file": "images/hod-10-case-tiktok-hero.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "TikTok case page hero: 'TikTok, worked with strategy'"
+  },
+  {
+    "file": "images/hod-11-case-tiktok-intro.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "TikTok page: editorial intro with a sticky phone visual"
+  },
+  {
+    "file": "images/hod-12-case-tiktok-why.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "TikTok page: why TikTok accelerates brand growth, icon feature list"
+  },
+  {
+    "file": "images/hod-m01-hero.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "House of Digital mobile hero"
+  },
+  {
+    "file": "images/hod-m02-intelligence-platform.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "House of Digital mobile: Intelligence Platform section"
+  },
+  {
+    "file": "images/hos-01-hero.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of Stories hero in pink: 'an integral content studio'"
+  },
+  {
+    "file": "images/hos-02-hero-horizontal-scroll.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of Stories: pinned hero mid horizontal transition"
+  },
+  {
+    "file": "images/hos-03-hero-manifesto.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of Stories manifesto: redefining how brands connect with people"
+  },
+  {
+    "file": "images/hos-04-services.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of Stories services with soft still-life product imagery"
+  },
+  {
+    "file": "images/hos-05-services-carousel.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Services carousel: content studio, production, social media"
+  },
+  {
+    "file": "images/hos-06-content-platform.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House Content Platform: in-house AI content tool on a laptop mock-up"
+  },
+  {
+    "file": "images/hos-07-ugc-platform.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House UGC platform for brands and creators"
+  },
+  {
+    "file": "images/hos-08-clients-footer.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Client logos and the pink footer with B Corp badge"
+  },
+  {
+    "file": "images/hos-m01-hero.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "House of Stories mobile hero"
+  },
+  {
+    "file": "images/hos-m02-services.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "House of Stories mobile: services section"
+  },
+  {
+    "file": "images/hoai-01-hero.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of AI hero in mint: 'full-stack AI for companies'"
+  },
+  {
+    "file": "images/hoai-02-hero-horizontal-scroll.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of AI: pinned hero sliding horizontally"
+  },
+  {
+    "file": "images/hoai-03-hero-manifesto.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of AI manifesto: transforming companies through AI"
+  },
+  {
+    "file": "images/hoai-04-services.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House of AI services: process automation, AI for sales, BI and prediction"
+  },
+  {
+    "file": "images/hoai-05-services-carousel.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Services carousel: AI audit, consulting and training, AI creation"
+  },
+  {
+    "file": "images/hoai-06-tech-developments.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Technology developments: platforms and custom AI software"
+  },
+  {
+    "file": "images/hoai-07-platforms-footer.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "AI platform partners (OpenAI, Google, AWS…) and the mint footer"
+  },
+  {
+    "file": "images/hoai-m01-hero.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "House of AI mobile hero"
+  },
+  {
+    "file": "images/hoai-m02-services.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "House of AI mobile: services with 3D render card"
+  }
+]

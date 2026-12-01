@@ -1,0 +1,242 @@
+[
+  {
+    "file": "images/01-home-hero.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Home hero over a full-bleed background video, gold keyword highlight"
+  },
+  {
+    "file": "video/hero-video-loop.mp4",
+    "kind": "video",
+    "w": 1440,
+    "h": 900,
+    "caption": "Hero background video loop with the rotating gold keyword in the headline",
+    "poster": "video/hero-video-loop-poster.webp"
+  },
+  {
+    "file": "images/02-media-collage.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Tilted collage of premium media placements below the hero"
+  },
+  {
+    "file": "images/03-precision-advertising.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Precision advertising: Data / Sites / Context tabs with a publisher logo wall"
+  },
+  {
+    "file": "images/04-products.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Products on a light band: CTV & Streaming, Audio, Digital OOH, Rich Media"
+  },
+  {
+    "file": "images/05-rich-media-formats.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Rich media formats: Dynamic, Engage and Feel cards with live previews"
+  },
+  {
+    "file": "images/06-rich-media-showcase.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Rich media in action: carousel of interactive ad units (Apollo 11 3D rocket)"
+  },
+  {
+    "file": "images/07-platform-chart.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "BeApolo platform: feature list and a live campaign dashboard chart"
+  },
+  {
+    "file": "images/08-stats.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "By the numbers: 500M managed, +320 brands, +50% engagement, 6 offices"
+  },
+  {
+    "file": "images/09-clients.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Global clients logo grid in gold-on-black"
+  },
+  {
+    "file": "images/10-brand-safety.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Brand safety: 70%+ viewability, 100% premium placements, IAS / DV / MOAT / IAB"
+  },
+  {
+    "file": "images/11-case-studies.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Case study cards with headline metrics (+47%, 80M, 3.2x)"
+  },
+  {
+    "file": "images/12-offices.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Global presence: six offices with dotted-map illustrations"
+  },
+  {
+    "file": "images/13-cta-demo-form.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Get started CTA with the request-a-demo form and Turnstile check"
+  },
+  {
+    "file": "images/14-footer.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Footer with legal links and cookie settings"
+  },
+  {
+    "file": "images/15-richmedia-lineup.webp",
+    "kind": "desktop",
+    "w": 2120,
+    "h": 848,
+    "caption": "The five interactive rich media ad units side by side"
+  },
+  {
+    "file": "video/richmedia-3d-units.mp4",
+    "kind": "video",
+    "w": 1440,
+    "h": 900,
+    "caption": "Rich media gallery: three.js Earth globe and Apollo 11 units animating live",
+    "poster": "video/richmedia-3d-units-poster.webp"
+  },
+  {
+    "file": "images/16-richmedia-gallery.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Rich media demo gallery page with all 300x600 ad units"
+  },
+  {
+    "file": "images/17-richmedia-gallery-rocket.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Rich media gallery: featured-launch rocket selector unit"
+  },
+  {
+    "file": "images/ad-01-apollo11-3d.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Apollo 11 ad unit: three.js Saturn V rocket model (300x600)"
+  },
+  {
+    "file": "images/ad-02-moon-rover-game-idle.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Playable ad: moon rover mini-game, start screen"
+  },
+  {
+    "file": "images/ad-03-moon-rover-game-play.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Playable ad in progress: dodge the aliens, lives shown as hearts"
+  },
+  {
+    "file": "images/ad-04-moon-phase-slider.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Before/after slider ad: full moon vs new moon"
+  },
+  {
+    "file": "images/ad-05-moon-phase-slider-dragged.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Moon phase slider dragged to reveal the crescent"
+  },
+  {
+    "file": "images/ad-06-earth-globe-3d.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Earth globe ad: rotating three.js globe with location pin, '195 countries'"
+  },
+  {
+    "file": "images/ad-07-rocket-selector-saturn-v.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Rocket selector ad: Saturn V featured launch"
+  },
+  {
+    "file": "images/ad-08-rocket-selector-shuttle.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Rocket selector ad: Space Shuttle selected"
+  },
+  {
+    "file": "images/ad-09-rocket-selector-starship.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Rocket selector ad: Starship selected"
+  },
+  {
+    "file": "images/m01-home-hero.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile home hero with background video"
+  },
+  {
+    "file": "images/m02-precision-advertising.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile: precision advertising section"
+  },
+  {
+    "file": "images/m03-rich-media-showcase.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile: rich media showcase carousel"
+  },
+  {
+    "file": "images/m04-platform.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile: BeApolo platform feature list"
+  },
+  {
+    "file": "images/m05-clients.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile: client logo grid"
+  },
+  {
+    "file": "images/m06-case-studies.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile: case study card"
+  }
+]

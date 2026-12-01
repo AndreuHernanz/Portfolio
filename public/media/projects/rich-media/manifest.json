@@ -1,0 +1,597 @@
+[
+  {
+    "file": "images/01-wall-interactive-formats.webp",
+    "kind": "desktop",
+    "w": 2400,
+    "h": 1400,
+    "caption": "Interactive formats wall — Granini, Forté Stress, Forté Noche, Disney, Magnesio, Waynabox"
+  },
+  {
+    "file": "images/02-wall-tech-and-motor.webp",
+    "kind": "desktop",
+    "w": 2400,
+    "h": 1400,
+    "caption": "Wall of tech & motor ads — ASUS galleries, card stack, ROG slider, Yamaha hotspots, 3D cube"
+  },
+  {
+    "file": "images/03-wall-video-and-games.webp",
+    "kind": "desktop",
+    "w": 2400,
+    "h": 1400,
+    "caption": "Wall of scratch, catalogue, Frozen Play video and countdown ads — Mustela, Colnatur, Symbioram"
+  },
+  {
+    "file": "images/04-granini-daypart-morning.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Day-parting ad — Granini, morning creative swapped by local time (300x600)"
+  },
+  {
+    "file": "images/05-granini-daypart-midday.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Day-parting ad — Granini, midday break creative (300x600)"
+  },
+  {
+    "file": "images/06-granini-daypart-evening.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Day-parting ad — Granini, evening creative with rotating products (300x600)"
+  },
+  {
+    "file": "images/07-fortestress-intro.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Phone-UI storytelling ad — Forté Stress, intro state (300x600)"
+  },
+  {
+    "file": "images/08-fortestress-notifications.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Phone-UI storytelling ad — Forté Stress, notifications pile up (300x600)"
+  },
+  {
+    "file": "images/09-fortestress-payoff.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Phone-UI storytelling ad — Forté Stress, payoff state (300x600)"
+  },
+  {
+    "file": "images/10-pulse-fortenoche-noise.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Pulse interaction ad — Forté Noche, animated noise before tap (300x600)"
+  },
+  {
+    "file": "images/11-pulse-fortenoche-sequence.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Pulse interaction ad — Forté Noche, text sequence after tap (300x600)"
+  },
+  {
+    "file": "images/12-pulse-fortenoche-impact.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Pulse interaction ad — Forté Noche, full-bleed impact frame (300x600)"
+  },
+  {
+    "file": "images/13-carousel-pro-mickey.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Draggable product carousel — Disney Jr. Mickey & Minnie toys (300x600)"
+  },
+  {
+    "file": "images/14-carousel-pro-mickey-dragged.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Draggable product carousel — Mickey & Minnie, after a swipe (300x600)"
+  },
+  {
+    "file": "images/15-yamaha-gama-max-hotspots.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Hotspot catalogue with model carousel — Yamaha MAX scooter range (300x600)"
+  },
+  {
+    "file": "images/16-yamaha-gama-max-xmax300.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Hotspot catalogue — Yamaha MAX range, XMAX 300 selected (300x600)"
+  },
+  {
+    "file": "images/17-asus-card-stack.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Swipeable card stack — ASUS ExpertBook Ultra feature cards (300x600)"
+  },
+  {
+    "file": "images/18-asus-card-stack-swiped.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Swipeable card stack — ASUS ExpertBook Ultra, after swiping (300x600)"
+  },
+  {
+    "file": "images/19-asus-glass-gallery.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Glass accordion gallery — ASUS Zenbook A14 (300x600)"
+  },
+  {
+    "file": "images/20-asus-glass-gallery-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Glass accordion gallery — ASUS Zenbook A14, second panel open (300x600)"
+  },
+  {
+    "file": "images/21-asus-glass-gallery-3.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Glass accordion gallery — ASUS Zenbook A14, lifestyle panel (300x600)"
+  },
+  {
+    "file": "images/22-scratch-mustela-before.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Scratch-off canvas ad — Mustela, before scratching (300x600)"
+  },
+  {
+    "file": "images/23-scratch-mustela-partial.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Scratch-off canvas ad — Mustela, partially scratched (300x600)"
+  },
+  {
+    "file": "images/24-scratch-mustela-revealed.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Scratch-off canvas ad — Mustela, fully revealed (300x600)"
+  },
+  {
+    "file": "images/25-frozenplay-symbioram.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Frozen Play video ad — Symbioram Sticks, video + static panel (300x600)"
+  },
+  {
+    "file": "images/26-frozenplay-symbioram-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Frozen Play video ad — Symbioram Sticks, later video frame (300x600)"
+  },
+  {
+    "file": "images/27-frozenplay-colnatur.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Frozen Play video ad — Colnatur \"Me mueve\" (300x600)"
+  },
+  {
+    "file": "images/28-frozenplay-colnatur-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Frozen Play video ad — Colnatur, later video frame (300x600)"
+  },
+  {
+    "file": "images/29-catalogue-pointer-mustela.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Catalogue & pointer ad — Mustela Stelatopia, numbered hotspots (300x600)"
+  },
+  {
+    "file": "images/30-catalogue-pointer-mustela-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Catalogue & pointer ad — Mustela Stelatopia, auto-cycled product (300x600)"
+  },
+  {
+    "file": "images/31-countdown-melagyn.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Live countdown ad — Melagyn (Kern Pharma) Bali giveaway (300x600)"
+  },
+  {
+    "file": "images/32-before-after-rog-xbox-ally.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Before/after slider — ROG Xbox Ally handheld (300x600)"
+  },
+  {
+    "file": "images/33-before-after-rog-xbox-ally-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Before/after slider — ROG Xbox Ally, handle mid-sweep (300x600)"
+  },
+  {
+    "file": "images/34-carousel-yamaha-black-friday.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Inertia carousel — Yamaha Black Friday apparel (300x600)"
+  },
+  {
+    "file": "images/35-carousel-yamaha-black-friday-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Inertia carousel — Yamaha Black Friday, after a drag (300x600)"
+  },
+  {
+    "file": "images/36-cycle-fortenoche.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Tabbed cycle ad — Forté Noche, \"Noche 1\" state (300x600)"
+  },
+  {
+    "file": "images/37-cycle-fortenoche-night15.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Tabbed cycle ad — Forté Noche, \"Noche 15\" state (300x600)"
+  },
+  {
+    "file": "images/38-fortemagnesio-intro.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Energy-meter slider ad — Forté Magnesio, intro (300x600)"
+  },
+  {
+    "file": "images/39-fortemagnesio-meter-high.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Energy-meter slider ad — Forté Magnesio, vertical slider at 88% (300x600)"
+  },
+  {
+    "file": "images/40-fortemagnesio-meter-low.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Energy-meter slider ad — Forté Magnesio, slider at 9% (300x600)"
+  },
+  {
+    "file": "images/41-fortemagnesio-payoff.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Energy-meter slider ad — Forté Magnesio, product payoff (300x600)"
+  },
+  {
+    "file": "images/42-pointer-catalog-asus-expertbook-p.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Pointer catalogue — ASUS ExpertBook P series hotspots (300x600)"
+  },
+  {
+    "file": "images/43-pointer-catalog-asus-expertbook-p-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Pointer catalogue — ASUS ExpertBook P, next model (300x600)"
+  },
+  {
+    "file": "images/44-carousel-scrollable-di4.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Scrollable carousel — Di4 small appliances (300x600)"
+  },
+  {
+    "file": "images/45-carousel-scrollable-di4-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Scrollable carousel — Di4, scrolled (300x600)"
+  },
+  {
+    "file": "images/46-frozenplay-rhinomer-640.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "Frozen Play video ad — Rhinomer, horizontal video + image (640x360)"
+  },
+  {
+    "file": "images/47-frozen-video-rhinomer-frio-640.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "Frozen video + GIF ad — Rhinomer Frío (640x360)"
+  },
+  {
+    "file": "images/48-proposal-eboca-form.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Interactive form ad (proposal) — Eboca restaurant finder (300x600)"
+  },
+  {
+    "file": "images/49-proposal-roulette-waynabox.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Prize-wheel ad (proposal) — Waynabox, spin to win (300x600)"
+  },
+  {
+    "file": "images/50-proposal-roulette-waynabox-prize.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Prize-wheel ad (proposal) — Waynabox, prize revealed (300x600)"
+  },
+  {
+    "file": "images/51-proposal-catch-game-brownie.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Catch-the-products mini game (proposal) — Brownie (300x600)"
+  },
+  {
+    "file": "images/52-proposal-imagin-cards.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Card ad (proposal) — imagin card (300x600)"
+  },
+  {
+    "file": "images/53-proposal-imagin-cards-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Card ad (proposal) — imagin, feature hotspots on card (300x600)"
+  },
+  {
+    "file": "images/54-proposal-dots-zoom.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Dots zoom-in ad (proposal) — fashion lookbook hotspots (300x600)"
+  },
+  {
+    "file": "images/55-proposal-dots-zoom-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Dots zoom-in ad (proposal) — zoomed into a hotspot (300x600)"
+  },
+  {
+    "file": "images/56-proposal-memory-brownie.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Memory game ad (proposal) — Brownie, start screen (300x600)"
+  },
+  {
+    "file": "images/57-proposal-memory-brownie-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Memory game ad (proposal) — Brownie, cards flipped (300x600)"
+  },
+  {
+    "file": "images/58-wip-cube-3d-asus.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "3D cube video ad (in development) — ASUS Zenbook A16 (300x600)"
+  },
+  {
+    "file": "images/59-wip-cube-3d-asus-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "3D cube video ad (in development) — ASUS, cube rotated to the lifestyle face (300x600)"
+  },
+  {
+    "file": "images/60-wip-refill-game-mustela.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Pour-to-refill mini game (in development) — Mustela (300x600)"
+  },
+  {
+    "file": "images/61-wip-refill-game-mustela-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Pour-to-refill mini game (in development) — Mustela, bottle filling (300x600)"
+  },
+  {
+    "file": "images/62-wip-volotea-quiz.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Destination quiz ad (in development) — Volotea (300x600)"
+  },
+  {
+    "file": "images/63-wip-snow-report-aramon.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Live snow-report ad (in development) — Aramón (300x600)"
+  },
+  {
+    "file": "images/64-proto-fake-chat.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Fake chat ad (prototype) — scripted chatbot conversation (300x600)"
+  },
+  {
+    "file": "images/65-proto-fake-chat-2.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Fake chat ad (prototype) — conversation after two choices (300x600)"
+  },
+  {
+    "file": "images/66-proto-fake-chat-maker.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "FakeChatMaker — visual editor for building fake-chat ad conversation trees"
+  },
+  {
+    "file": "images/67-banner-viewer-gallery.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Banner Viewer — local Python tool that indexes every ad folder into a gallery"
+  },
+  {
+    "file": "images/68-banner-viewer-wall.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Banner Viewer — live thumbnail wall of the 5 Real production ads"
+  },
+  {
+    "file": "images/69-banner-viewer-search.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Banner Viewer — real-time search filtering ads by name (\"Asus\")"
+  },
+  {
+    "file": "images/70-banner-viewer-preview.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Banner Viewer — true-size preview modal of a single ad"
+  },
+  {
+    "file": "video/fortestress-notifications.mp4",
+    "poster": "video/fortestress-notifications-poster.webp",
+    "kind": "video",
+    "w": 600,
+    "h": 1200,
+    "caption": "Forté Stress phone-UI ad — notifications stack up, then the stress payoff (300x600)"
+  },
+  {
+    "file": "video/scratch-mustela.mp4",
+    "poster": "video/scratch-mustela-poster.webp",
+    "kind": "video",
+    "w": 600,
+    "h": 1200,
+    "caption": "Mustela scratch-off ad — auto sponge hint, then scratching reveals the creative (300x600)"
+  },
+  {
+    "file": "video/carousel-mickey.mp4",
+    "poster": "video/carousel-mickey-poster.webp",
+    "kind": "video",
+    "w": 600,
+    "h": 1200,
+    "caption": "Disney Mickey & Minnie carousel ad — dragging the product strip (300x600)"
+  },
+  {
+    "file": "video/cube-3d-asus.mp4",
+    "poster": "video/cube-3d-asus-poster.webp",
+    "kind": "video",
+    "w": 600,
+    "h": 1200,
+    "caption": "ASUS Zenbook A16 3D cube ad (in development) — rotating video/image faces (300x600)"
+  },
+  {
+    "file": "video/roulette-waynabox.mp4",
+    "poster": "video/roulette-waynabox-poster.webp",
+    "kind": "video",
+    "w": 600,
+    "h": 1200,
+    "caption": "Waynabox prize-wheel ad (proposal) — spin and prize reveal (300x600)"
+  },
+  {
+    "file": "video/granini-daypart.mp4",
+    "poster": "video/granini-daypart-poster.webp",
+    "kind": "video",
+    "w": 600,
+    "h": 1200,
+    "caption": "Granini day-parting ad — product carousel within the midday creative (300x600)"
+  },
+  {
+    "file": "video/fortemagnesio-meter.mp4",
+    "poster": "video/fortemagnesio-meter-poster.webp",
+    "kind": "video",
+    "w": 600,
+    "h": 1200,
+    "caption": "Forté Magnesio energy-meter ad — animated vertical slider demo (300x600)"
+  },
+  {
+    "file": "images/pitch-01-ordesa-symbioram.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Symbioram 300x600: \"tap to soothe the tummy\" interactive hotspot"
+  },
+  {
+    "file": "images/pitch-02-ordesa-catalogue.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1755,
+    "caption": "Imunoglukan 300x585 swipeable product catalogue"
+  },
+  {
+    "file": "images/pitch-03-ordesa-playable.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1755,
+    "caption": "Imunoglukan playable: move the goalkeeper to block the viruses"
+  },
+  {
+    "file": "images/pitch-04-imagin-cards.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Imagin 300x600 rich media with an animated card stack"
+  },
+  {
+    "file": "images/pitch-05-imagin-dco.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Imagin DCO: headline adapts to the viewer's city (Barcelona)"
+  },
+  {
+    "file": "images/pitch-06-blemil-steps.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1803,
+    "caption": "Blemil \"Bottle steps\": six gesture-driven steps, here \"clean hands\""
+  },
+  {
+    "file": "images/pitch-07-blemil-quiz.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1803,
+    "caption": "Blemil \"Myth or fact?\" quiz with two-button answers"
+  }
+]

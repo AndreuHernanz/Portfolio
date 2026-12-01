@@ -1,0 +1,163 @@
+[
+  {
+    "file": "images/01-login.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Login screen: email + password access over an illustrated Barcelona street-grid backdrop"
+  },
+  {
+    "file": "images/02-home.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Home: company Instagram wall, quick-access tool grid, upcoming birthdays and weekly hours"
+  },
+  {
+    "file": "images/03-time-tracking-today.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Time tracking: live day timeline with a running clock-in, plus hours and balance stats"
+  },
+  {
+    "file": "images/04-time-tracking-calendar.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Monthly time-tracking calendar with worked hours per day and a pending correction"
+  },
+  {
+    "file": "images/05-time-correction-request.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Correction request: original punches stay untouched; changes go to a manager for approval"
+  },
+  {
+    "file": "images/06-vacations-grid.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Team vacation planner: yearly balances and a day-by-day grid of requested and approved days"
+  },
+  {
+    "file": "images/07-payslips.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Private payslips list in \"My space\", visible only to the employee and authorised HR"
+  },
+  {
+    "file": "images/08-news.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "News feed with category filters and colour-coded cards for every House"
+  },
+  {
+    "file": "images/09-people-directory.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "People directory with animated blob avatars, job titles and contact details"
+  },
+  {
+    "file": "images/10-org-chart.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Org chart tab: the group and its Houses, each with its own brand colour"
+  },
+  {
+    "file": "images/11-my-team.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Manager view: team members' vacation balances and pending requests to approve or reject"
+  },
+  {
+    "file": "images/12-library.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Document library: policies, reports and protocols filtered by category and type"
+  },
+  {
+    "file": "images/13-impact.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Impact page: ESG indicators, yearly goals with progress bars and sustainability initiatives"
+  },
+  {
+    "file": "images/14-search-palette.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Cmd/Ctrl+K search palette returning pages, library documents, policies and news"
+  },
+  {
+    "file": "images/15-admin-users.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Admin: user management table with role, manager, birthday, start date and last login"
+  },
+  {
+    "file": "images/16-admin-employee-time.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Admin employee profile: daily punches with an inline correction to approve or reject"
+  },
+  {
+    "file": "images/17-admin-vacations.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Admin vacations: pending requests with one-click approval and the public holiday calendar"
+  },
+  {
+    "file": "images/18-admin-roles.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Roles and permissions matrix across Employee, Developer, Admin and Superadmin"
+  },
+  {
+    "file": "images/19-admin-modules.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Module switches: turn intranet sections and their inner tabs on or off for everyone"
+  },
+  {
+    "file": "images/20-admin-audit-log.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Audit log: every change, access and denied attempt, filterable by module, person and date"
+  },
+  {
+    "file": "images/m01-home.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile home: the Instagram wall reflows into a two-column grid"
+  },
+  {
+    "file": "images/m02-time-tracking.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile \"My space\": profile header, tenure counter and today's time-tracking timeline"
+  },
+  {
+    "file": "images/m03-people.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Mobile people directory with single-column cards and search"
+  }
+]

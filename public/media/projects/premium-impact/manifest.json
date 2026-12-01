@@ -1,0 +1,219 @@
+[
+  {
+    "file": "images/01-login.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "House Content Platform login: Firebase-authenticated access for sales and admins"
+  },
+  {
+    "file": "images/02-pitch-ordesa.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Ordesa client pitch page: three live 300x600 interactive banners with replay buttons"
+  },
+  {
+    "file": "images/03-pitch-imagin.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Imagin pitch page: rich-media card stack next to a geo-targeted DCO variant"
+  },
+  {
+    "file": "images/04-pitch-blemil.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Blemil 2027 proposal: two interactive concepts, \"Bottle steps\" and \"Myth or fact?\""
+  },
+  {
+    "file": "images/05-pitch-blemil-detail.webp",
+    "kind": "desktop",
+    "w": 1920,
+    "h": 1200,
+    "caption": "Blemil concepts with gesture notes (rub, hold, swipe, shake) and reset controls"
+  },
+  {
+    "file": "images/m01-pitch-ordesa.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Ordesa pitch on mobile: banners stack vertically and stay fully playable"
+  },
+  {
+    "file": "images/m02-pitch-imagin.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Imagin pitch on mobile with the rich-media and DCO banners"
+  },
+  {
+    "file": "images/m03-pitch-blemil.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Blemil proposal on mobile with intro copy and the first interactive banner"
+  },
+  {
+    "file": "images/m04-login.webp",
+    "kind": "mobile",
+    "w": 1170,
+    "h": 2532,
+    "caption": "Content Platform login on mobile"
+  },
+  {
+    "file": "images/ad-01-ordesa-symbioram.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Symbioram 300x600: \"tap to soothe the tummy\" interactive hotspot"
+  },
+  {
+    "file": "images/ad-02-ordesa-catalogue.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1755,
+    "caption": "Imunoglukan 300x585 swipeable product catalogue"
+  },
+  {
+    "file": "images/ad-03-ordesa-playable.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1755,
+    "caption": "Imunoglukan playable: move the goalkeeper to block the viruses"
+  },
+  {
+    "file": "images/ad-04-imagin-cards.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Imagin 300x600 rich media with an animated card stack"
+  },
+  {
+    "file": "images/ad-05-imagin-dco.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1800,
+    "caption": "Imagin DCO: headline adapts to the viewer's city (Barcelona)"
+  },
+  {
+    "file": "images/ad-06-blemil-steps.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1803,
+    "caption": "Blemil \"Bottle steps\": six gesture-driven steps, here \"clean hands\""
+  },
+  {
+    "file": "images/ad-07-blemil-quiz.webp",
+    "kind": "ad",
+    "w": 900,
+    "h": 1803,
+    "caption": "Blemil \"Myth or fact?\" quiz with two-button answers"
+  },
+  {
+    "file": "images/ad-08-makita-360.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "Makita 360° product viewer format (640x360)"
+  },
+  {
+    "file": "images/ad-09-calculator.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "Interactive savings calculator with a draggable slider (640x360)"
+  },
+  {
+    "file": "images/ad-10-asus-carousel.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "ASUS AI PC carousel with header CTA and product rail (640x360)"
+  },
+  {
+    "file": "images/ad-11-yamaha-carousel.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "Yamaha double carousel showing apparel and promo copy (640x360)"
+  },
+  {
+    "file": "images/ad-12-juguettos-catalog.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "Juguettos \"Fan Zone\" catalogue with product thumbnails (640x360)"
+  },
+  {
+    "file": "images/ad-13-yatekomo-dynamic.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "Yatekomo dynamic copy that changes with day and time (640x360)"
+  },
+  {
+    "file": "images/ad-14-sanytol-clean.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "Sanytol \"wipe to clean\" interaction revealing a spotless surface (640x360)"
+  },
+  {
+    "file": "images/ad-15-rosa-clara-form.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "Rosa Clará in-ad lead form to book a bridal fitting (640x360)"
+  },
+  {
+    "file": "images/ad-16-kh7-gallery.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "KH-7 gallery showcase with multiple product scenes (640x360)"
+  },
+  {
+    "file": "images/ad-17-blemil-slider.webp",
+    "kind": "ad",
+    "w": 1710,
+    "h": 1110,
+    "caption": "Blemil before/after slider revealing the new formula (570x370)"
+  },
+  {
+    "file": "images/ad-18-reebok-story.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "Reebok story-style format with tappable panels (640x360)"
+  },
+  {
+    "file": "images/ad-19-isdin-uv.webp",
+    "kind": "ad",
+    "w": 1920,
+    "h": 1080,
+    "caption": "ISDIN live UV-index creative recommending sun protection (640x360)"
+  },
+  {
+    "file": "images/wall-01-creatives.webp",
+    "kind": "ad",
+    "w": 1912,
+    "h": 804,
+    "caption": "Wall of in-stream rich-media formats: 360 viewer, carousels, catalogue, wipe-to-clean, form, UV"
+  },
+  {
+    "file": "images/wall-02-creatives.webp",
+    "kind": "ad",
+    "w": 1912,
+    "h": 804,
+    "caption": "Second wall: calculator, dynamic copy, gallery, before/after slider and story formats"
+  },
+  {
+    "file": "images/wall-03-pitch-banners.webp",
+    "kind": "ad",
+    "w": 1888,
+    "h": 668,
+    "caption": "Client pitch banners side by side: Ordesa, Imagin and Blemil 300x600 interactive units"
+  }
+]
